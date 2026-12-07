@@ -1,3 +1,1 @@
-from django.contrib import admin
-
-# Register your models here.
+"""В приложении API нет моделей для регистрации."""
